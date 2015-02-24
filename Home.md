@@ -16,14 +16,14 @@ Download latest version at: [http://www.homeportals.net/downloads.cfm]
 
 [[br]]
 # Starting Points
-* [wiki:GeneralOverview General Overview]
-* [wiki:SettingUpHomePortals Setting up HomePortals]
-* [wiki:UsingHomePortals Using HomePortals]
-* [wiki:HelloWorld Creating a 'Hello World' Page]
+* [[General Overview|GeneralOverview]]
+* [[Setting up HomePortals|SettingUpHomePortals]]
+* [[Using HomePortals|UsingHomePortals]]
+* [[Creating a 'Hello World' Page|HelloWorld]]
 
 # Documentation
-* [wiki:HomePortalsEngine The HomePortals Engine]
-  * [wiki:PageProvider The Page Provider]
+* [[The HomePortals Engine|HomePortalsEngine]]
+  * [[The Page Provider|PageProvider]]
   * [wiki:HomePortalsPages#ThePageRenderer The Page Renderer]
   * [wiki:Resources#TheCatalog The Catalog]
   * [wiki:caching Caching in HomePortals]
