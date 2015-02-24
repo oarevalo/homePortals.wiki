@@ -1,7 +1,7 @@
 
 The purpose of this wiki is to manage and track the development of the HomePortals Framework project. This site also acts as a central point where to store all documentation and related information to the project.
 
-[[br]]
+
 
 # What is HomePortals?
 
@@ -11,10 +11,10 @@ HomePortals is distributed freely under the [Apache 2.0 license](http://www.apac
 
 Download latest version at: [http://www.homeportals.net/downloads.cfm]
 
-[[br]]
+
 *See What's New in HomePortals 3.2:* [wiki:homePortals32Changes]
 
-[[br]]
+
 # Starting Points
 * [[General Overview|GeneralOverview]]
 * [[Setting up HomePortals|SettingUpHomePortals]]
@@ -56,7 +56,7 @@ Download latest version at: [http://www.homeportals.net/downloads.cfm]
 * Resource Types: [wiki:resTypesContent content], [wiki:resTypesFeed feed], [wiki:resTypesImage image]
 
 
-[[br]]
+
 # Important Links
 ## Resources
 * Official website: http://www.homeportals.net
@@ -69,6 +69,6 @@ Download latest version at: [http://www.homeportals.net/downloads.cfm]
 
 ## Fun Stuff
 * HomePortals Circa 2006: [The HomePortals Extensible Home Page (Techcrunch)](http://techcrunch.com/2006/01/01/want-to-see-another-ajax-homepage/)
-[[BR]]
+
 For a complete list of local wiki pages, see TitleIndex.
 

@@ -2,7 +2,7 @@
 # Overview
 This content renderer displays a simple navigation menu.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -15,7 +15,7 @@ This content renderer displays a simple navigation menu.
 ||hovercolor||string||Used to indicate the background color on the menu items when hovering over them. Only used for 'Horizontal' and 'Vertical' list types. To fall back to the current page's style, use 'none'.||
 ||pageHREF||string||Use this field to provide the format for the page URLs on the menu. To indicate the page name of the selected item, use the token %pageName. By default is '?page=%pageName'||
 
-[[br]]
+
 
 # Usage Notes
 _none_

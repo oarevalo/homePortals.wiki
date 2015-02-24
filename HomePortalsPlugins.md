@@ -2,7 +2,7 @@
 # Overview
 Plugins are a mechanism provided by the HomePortals platform to allow custom behaviors and extensions. The basic idea is that the platform provides specific hooks or extensions points in which it can call arbitrary code that you provide. Plugins can do a lot of things during runtime, such as modifying the app configuration, modify the page after it has been rendered, apply custom logic when a page is called, etc. A common use for plugins is also to encapsulate or bundle together a specific configuration and apply it to an existing app, such as adding a new resource type, resource library and content renderer that work together.
 
-[[br]]
+
 
 # Adding a Plugin to Your App
 All plugins must be declared on the HomePortals configuration. This can be done either by explicitly adding it to your application's config file, or by adding it programmatically to the homePortalsConfigBean object.
@@ -27,7 +27,7 @@ Or, programmatically:
 
 Each declared plugin must contain a name and a path to the CFC that implements the plugin. If you omit the path attribute, HomePortals will look for a cfc at `/homePortals/plugins/{pluginName}/plugin.cfc`. HomePortals comes with a number of plugins included. They are all located in the /homePortals/plugins directory.
 
-[[BR]]
+
 
 # Building Your Own Plugins
 A plugin is a component that inherits from _homePortals.components.plugin_.
@@ -42,7 +42,7 @@ The following table describes the plugin injection points:
 ||onBeforePageLoad()||string||this method is executed before a call to loadPage(). The argument is the path to the requested page, and its return value is also a page path||
 ||onAfterPageLoad()||pageRenderer||this method is executed right before the call to loadPage() returns. The input is the pageRenderer object corresponding to the page loaded. This method also returns a pageRenderer object||
 
-[[BR]]
+
 
 # Plugin Methods
 
@@ -74,7 +74,7 @@ This method returns a the name under which this plugin was registered on the cur
 This is a helper method that loads a plugin-specific HomePortals config file. Loading plugin settings through this method allows the config file to use any plugin properties as tokens for dynamic values. Additional tokens supported are {appRoot} for the application root and {pluginName} for the name under which this plugin has been registered on the application. Also, you can use {pluginPath} to indicate a web accessible path to the plugin directory. If pluginPath is not given as a plugin property, then it will be guessed based on the plugin cfc path.
 
 
-[[br]]
+
 # Best Practices
 ## Modify App Configuration Via Plugin
 Plugins sometimes require to modify the application configuration in order to add features. For example, the Modules plugin, when activated in an application, modifies the configuration to add a new resource type, a new content renderer, inject additional css and javascript resources on every page and add a few page properties used to define some plugin settings.

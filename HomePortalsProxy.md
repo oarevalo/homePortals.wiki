@@ -1,6 +1,6 @@
 The proxy is a component that allows remote interaction with the homePortals engine instance of a running application. This component provides several _remote_ methods that can be called externally. The proxy is not available by default and must be explicitly enabled for each application that wishes to expose remote functionality.
 
-[[br]]
+
 
 # Enabling The HomePortalsProxy
 
@@ -19,7 +19,7 @@ Within your new components, override the following variables as needed:
 	</cfcomponent>
 	
 
-[[br]]
+
 
 # Available Remote Methods
 ||*Method_'||'_Description*||

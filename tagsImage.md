@@ -2,7 +2,7 @@
 # Overview
 Use this content renderer to display an image.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -13,7 +13,7 @@ Use this content renderer to display an image.
 ||label||string||Image label. Displayed below the image||
 ||link||string||If not empty, indicates a URL to go to when clicking on the image.||
 
-[[br]]
+
 
 # Usage Notes
 _none_

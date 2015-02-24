@@ -7,7 +7,7 @@ With the accounts plugin, pages can be grouped in multiple accounts; each of whi
 
 Accounts data can be stored on a database or in XML files.
 
-[[br]]
+
 
 # Enabling The Plugin
 
@@ -17,7 +17,7 @@ To enable this plugin, add the following line to the <plugins/> section of your 
 	<plugin name="accounts" />
 	
 
-[[br]]
+
 
 # Plugin Configuration
 This plugin is configured by providing a configuration file. This file must be named `accounts-config.xml.cfm` and must be placed within a directory named `config` under your Application's root directory.
@@ -34,7 +34,7 @@ This file should contain the following elements (all optional, except the root n
 ||<newPageTemplate>||Path to a HomePortals page used as the template when adding a new page to an account. If empty, no page will be created automatically.||
 ||<siteIndexableProperties>||A list of page property names that will be indexed as part of a site. These properties are available when calling site.getPages() on an account's Site instance. ||
 
-[[br]]
+
 
 # Using The Plugin
 When requesting a HomePortals page, the plugin will check the page path to see if it should be served as an account page. All page paths that fall within the accounts root path will be treated as account pages, being the first level above the account root considered the account name and anything after that will be the account page. 

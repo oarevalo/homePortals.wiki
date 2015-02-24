@@ -10,7 +10,7 @@ In the case of page cache, HomePortals will always check the last modified date 
 
 The caching mechanism is integrated into the HomePortals engine instance. This means that it gets reinitialized every time the engine instance gets recreated or reinitialized.
 
-[[br]]
+
 
 # Configuring The Cache
 

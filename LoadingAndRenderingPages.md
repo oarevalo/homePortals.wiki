@@ -46,7 +46,7 @@ This example shows how you can render a page by assembling a pageBean object ins
 	</cfoutput>
 	
 
-[[br]]
+
 
 # Making It Simpler
 To make writing HomePortals applications really simple, HomePortals provides a cfm template that you can include in your applications. This template encapsulates the whole process of instantiating the HomePortals engine, loading a page from a path (by passing the path as a URL variable), and displaying it on the screen.
@@ -61,7 +61,7 @@ This approach let's you get started with fully functional HomePortals applicatio
 
 Of course, if your requirements are more complex or you need to integrate HomePortals with an existing application or with another MVC framework then your approach will likely be different. 
 
-[[br]]
+
 
 # Passing Parameters To Your Pages: The Context Object
 

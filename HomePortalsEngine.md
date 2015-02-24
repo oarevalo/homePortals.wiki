@@ -9,7 +9,7 @@ Similarly, the engine is never aware of any input obtained from the browser envi
 
 Also, having the entire environment contained within a single component instance allows HomePortals to be integrated within bigger applications and to interact safely with other frameworks.
 
-[[br]]
+
 
 # Page and Application Lifecycle
 
@@ -43,7 +43,7 @@ The recommended approach is to initialize the homePortals instance and store its
 
 Once the engine instance is available, then is time to load the requested HomePortals page. In this example the requested page is given by the "page" variable, which can typically be obtained from the current URL parameters. The HomePortals engine's `loadPage()` method returns a [wiki:HomePortalsPages#ThePageRenderer PageRenderer] object. Calling the `pageRenderer.renderPage()` method will process the page contents and return the final HTML for the requested page. Finally the calling application can use the returning string value to output it to the browser.
 
-[[br]]
+
 
 # Manipulating The HomePortals Environment
 The HomePortals engine also provides multiple methods to access the internal components of the platform. You can use these components to manipulate the entire environment.

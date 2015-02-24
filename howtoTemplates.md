@@ -2,17 +2,17 @@
 # Overview
 Although HomePortals provides default templates for page and modules, you are not restricted to use the provided templates for all your pages. You can create your own custom templates that better fit your needs. This section will describe the basic steps required to create and use your own templates. We will assume that you want to create both a new Page template and a Module template.
 
-[[br]]
+
 
 # About Templates
 It is recommeded that you first familiarize yourself with what Templates are in HomePortals. Read [wiki:HomePortalsTemplates this page] to do just that.
 
-[[br]]
+
 
 # Setting up The Sample Application
 Before we get into building our own templates, first we need to make sure we have a functioning application where to test them. Follow the steps on [wiki:howtoSkeletonApp this guide] to build a very simple skeleton application.
 
-[[br]]
+
 
 # Creating the Templates
 1. The first thing we need to do, is create the templates themselves. We will create two templates, one for pages and one for modules. Remember that templates are just plain HTML documents, so you can put in them anything that you can normally do on a pure HTML page; that is, you can css, javascript, any HTML tag you want, even HTML5.

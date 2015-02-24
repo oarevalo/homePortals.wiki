@@ -2,7 +2,7 @@
 # Overview
 Displays a list of available resources of the given type.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -22,7 +22,7 @@ Displays a list of available resources of the given type.
 ||searchFields||string||Indicates which resource properties to use when filtering by name. Defaults to id, package and description||
 ||searchFilter||string||A custom sql expression to filter resources||
 
-[[br]]
+
 
 # Usage Notes
 _None_

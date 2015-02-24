@@ -2,7 +2,7 @@
 # Overview
 Displays a list of available image resources.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -23,7 +23,7 @@ Displays a list of available image resources.
 ||thumbnails||string||Indicates whether to automatically generate the thumbnails for the images. Defaults to True||
 ||thumbnailsPath||string||When thumbnails are created automatically, this setting tells which folder within the app root will be used to store the generated images||
 
-[[br]]
+
 
 # Usage Notes
 _None_

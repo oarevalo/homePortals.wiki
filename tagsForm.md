@@ -2,7 +2,7 @@
 # Overview
 Use this content renderer to creates a simple form on the page.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -11,7 +11,7 @@ Use this content renderer to creates a simple form on the page.
 ||method||string||Form submission method: Get or Post. Defaults to 'Post'.||
 ||submitLabel||string||The label to use for the Submit button. Defaults to 'Submit'||
 
-[[br]]
+
 
 # Usage Notes
 Each element on _elements_ attribute can be either a single string value or a list delimited with the "|" character.

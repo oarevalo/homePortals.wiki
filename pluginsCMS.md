@@ -2,7 +2,7 @@
 # Overview
 This plugin provides an in-page authoring interface for managing site content and layout. The CMS user interface is invoked by appending the 'admin' parameter to the current URL
 
-[[br]]
+
 # Enabling The Plugin
 To enable this plugin, add the following lines to the <plugins/> section of your [wiki:homePortals-config.xml homePortals-config.xml.cfm] file:
 	
@@ -10,7 +10,7 @@ To enable this plugin, add the following lines to the <plugins/> section of your
 	<plugin name="jquery" />
 	<plugin name="cms" />
 	
-[[br]]
+
 
 # Plugin Configuration
 This plugin can be customized by the calling application using the following [wiki:PageProperties page properties]:
@@ -19,7 +19,7 @@ This plugin can be customized by the calling application using the following [wi
 ||plugins.cms.cmsGateway||cms-gateway.cfm||The name of the gateway cfm template to use as endpoint for the AJAX functionality||
 ||plugins.cms.cmsLinkFormat||{appRoot}/index.cfm?page={page}||URL format for generating links within the site. Use the tokens {appRoot} and {page} to customize the URLs||
 
-[[br]]
+
 
 # Using The Plugin
 When this plugin is enabled, you can invoke the CMS interface by appending the parameter "admin" to your application's URL. For example:

@@ -9,7 +9,7 @@ A resource library can contain any number of resource types. See ResourceTypes f
 
 When declaring a resource library on the HomePortals configuration, you must indicate the path to where the library is contained. Optionally you can indicate a prefix to determine the Resource Library Type. If no prefix is given, HomePortals will use the value of the *defaultResourceLibraryType* config setting to determine which library type is used by default.
 
-[[br]]
+
 
 # Resource Library Types
 HomePortals supports multiple types of resource libraries. The type dictates how resources are stored and accessed. The default library type is based on the file system, which means that all resources are stored as files on a web accessible path along with your site files. HomePortals also provides support for a database-backed resource library. Additionally you can also create your own resource library type implementations.
@@ -50,7 +50,7 @@ All resource libraries must implement the `homePortals.components.resourceLibrar
 Each custom library type must be defined on the application's config file using the [wiki:homePortals-config.xml#resourceLibraryType <resourceLibraryType />] tag. 
 
 
-[[br]]
+
 
 # Declaring Resource Libraries
 
@@ -69,7 +69,7 @@ A HomePortals application can have any number of libraries defined. When using t
 HomePortals will use all resource library paths defined on the application's config file in addition to the ones defined on the main [wiki:homePortals-config.xml] in the /homePortals/config directory.
 
 
-[[br]]
+
 
 # Declaring Resource Types
 

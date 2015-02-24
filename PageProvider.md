@@ -6,7 +6,7 @@ HomePortals provides a default implementation (`homePortals.components.defaultPa
 
 Alternatively, there is also another implementation that stores pages on a database. To enable this you must use `homePortals.components.dbPageProvider` as the `<pageProviderClass />` setting. You can read more about storing pages on a database [wiki:HomePortalsPages#StoringPagesonaDatabase here].
 
-[[br]]
+
 
 # Interacting with Pages On Your Application
 If you want to do any kind of interaction with pages on your app (other than just rendering them), then you need to do this through the current page provider instance. This is to ensure that your app will work regardless of what page provider implementation is being used.

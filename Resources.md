@@ -7,14 +7,14 @@ The different kinds of resources are called [wiki:ResourceTypes Resource Types].
 
 An application can have any number of resource libraries, and can also define its own resource types. Typically these tasks are done within the application configuration.
 
-[[br]]
+
 
 # Resource Beans
 A resource bean (`homePortals.components.resourceBean`) is a component that represents a resource in an application. These beans are used mostly as containers for all the properties that a resource can have.
 
 You can provide custom behavior and properties to your own resources by implementing your own resource bean components (must extend `homePortals.components.resourceBean`) and declaring it within the [wiki:ResourceTypes resource type] declaration on your app config.
 
-[[br]]
+
 
 # Resource Properties
 All resources have the following standard properties, accessible through the Resource Bean object via getter/setter methods. 
@@ -28,7 +28,7 @@ All resources have the following standard properties, accessible through the Res
 ||ResourceLibrary||The [wiki:ResourceLibrary Resource Library] to which this resource belongs. All resources always belong to a library.||
 ||createdOn|| The date/time in which this resource was created.||
 
-[[br]]
+
 
 # Resource Files
 All resources have an optional associated file. There can only be one linked file per resource. For example in the case of an 'image' resource, the associated file would be the actual image file.
@@ -40,7 +40,7 @@ The Resource Bean object provides several methods to access and manipulate the a
 You can use the method `resourceBean.getFullHref()` to get the web-accessible path to the resource file (if any), and use the method `resourceBean.readFile()` to get its contents.
 
 
-[[br]]
+
 
 # The Catalog
 The catalog (`homePortals.components.catalog`) provides an index of all the resources available on an application. The catalog caches every resource that is used and also keeps an index of the contents of all the resource libraries in an app. 
@@ -62,7 +62,7 @@ Be aware that since the catalog caches resource data, it's important that you te
 
 * using `catalog.getResource()`: This is the standard method used to obtain a reference to a resource. Resources are cached the first time they are requested through the catalog, and any subsequent request will return the cached resource. However, you can force a reload of the resource by using the `forceReload=true` argument. This is helpful when you need to refresh one specific resource that you know has changed. For the opposite case, in which you know that the resource no longer exists and you need to remove it from the catalog, you can use the method `catalog.index()`
 
-[[br]]
+
 
 # The Resource Library Manager
 The Resource Library Manager (`homePortals.components.resourceLibraryManager`) is the object responsible for managing and controlling access to all the resource libraries available to an application.

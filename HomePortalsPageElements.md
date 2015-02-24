@@ -13,7 +13,7 @@ To create a page object, you need to create an instance of `homePortals.componen
 *NOTE:* Plugins (or applications) can provide support for additional elements that are not part of the standard page bean.
 
 
-[[br]]
+
 
 ## Page Title
 Title of the page.

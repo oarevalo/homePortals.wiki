@@ -2,7 +2,7 @@
 # Overview
 Displays a list of available Content resources with a customizable URL.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -14,7 +14,7 @@ Displays a list of available Content resources with a customizable URL.
 ||startRow||numeric||The initial row to display. Defaults to 1||
 ||package||string||Use this to show only content resources from a given package||
 
-[[br]]
+
 
 # Usage Notes
 _none_

@@ -2,14 +2,14 @@
 # Overview
 This renderer is used to facilitate the construction of contentRenderers based on pure HTML text and that don't require additional server-side processing. This renderer is ideal for wrapping common public javascript/html widgets found on the Internet. This cfc is itended to act as a base class and to be extended by the actual renderers that want to use it.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
 
 _None, but renderers that extend this component can define their own properties._
 
-[[br]]
+
 
 # Usage Notes
 To create a renderer based on this component, you must create a CFC that extends `homePortals.components.contentTagRenderers.custom`. The renderer content is provided by two external files. One file will provide the content to display on <head> section and the other is for the content that should go on the <body> section of the generated HTML page. These files must be named with the same name as the CFC but appending `_head.inc` and `_body.inc` respectively.

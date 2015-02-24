@@ -8,7 +8,7 @@ All content renderers must inherit from _homePortals.components.contentTagRender
 Typically content renderers are used to generate a fragment of the final HTML markup that will be sent to the browser, however this is not mandatory and content renderers can also be used for pure server-side processing.
 
 
-[[br]]
+
 
 # Configuring Content Renderers
 
@@ -25,12 +25,12 @@ On [wiki:homePortals-config.xml homePortals-config.xml.cfm] you declare content 
 	</renderTemplates>
 	
 
-*moduleType:* This is the name by which the renderer will be called within a page. You can use this name as the tag name for child elements of the <body> tag on a page, or for the value of the moduleType attribute.[[br]]
-*path:* The path to the component that implements the content renderer[[br]]
+*moduleType:* This is the name by which the renderer will be called within a page. You can use this name as the tag name for child elements of the <body> tag on a page, or for the value of the moduleType attribute.
+*path:* The path to the component that implements the content renderer
 
 HomePortals comes with several pre-defined content renderers located in the `/homePortals/renderers` directory. However, you can create more renderers to suit your needs. Also, you can override renderers by declaring your own but using the same moduleType name. Renderers defined at the application level will take precedence over renderers defined at the global level.
 
-[[br]]
+
 
 # Creating Your Own Content Renderers
 Content Renderers must extend `homePortals.components.contentTagRenderer`, and need to override the method `renderContent()`. This method is the one used to generate the content that will be returned by the pageRenderer.

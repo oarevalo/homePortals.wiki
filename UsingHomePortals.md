@@ -3,7 +3,7 @@ HomePortals can be used in several ways, depending mainly on the overall environ
 
 There are basically two ways in which you can use HomePortals in your applications: [wiki:UsingHomePortals#Standalone standalone] and [wiki:UsingHomePortals#Integrated integrated]. 
 
-[[br]]
+
 
 # Standalone
 
@@ -34,7 +34,7 @@ The purpose of this file in standalone is just to relay control of the rendering
 
 Now, every time you hit the index.cfm page the request will be relayed to HomePortals for processing. The previous directory structure and files ensures that the site will be a proper HomePortals site, however to be of any use you need to display some content.
 
-[[br]]
+
 
 ### Site Content
 
@@ -49,14 +49,14 @@ The default location of the page files is on the same directory where the applic
 
 The content root can be either relative to the application directory, or relative to the web server's root. To indicate a path relative to the webserver root start the path with the "/" character. Otherwise paths are assumed to be relative to the application directory. An interesting consequence to note is that HomePortals pages can be stored anywhere on the server, not only on the application's directory.
 
-[[br]]
+
 
 ### Site Resources
 
 Additionally, you may create a one or more subdirectories to store your site's ResourceLibraries.
 
 
-[[br]]
+
 
 ### Controlling HomePortals via URL Parameters
 
@@ -70,7 +70,7 @@ _HINT:_ The page and resetApp parameters do not necessarily need to be passed vi
 Find out more about pages [wiki:HomePortalsPages here].
 
 
-[[br]]
+
 
 ### Example URLs
 
@@ -105,7 +105,7 @@ To reset the application and force a reload of all settings and configuration:
 	
 
 
-[[br]]
+
 
 ### TIP: Dynamically Loading HomePortals Pages as .CFM Templates
 
@@ -121,7 +121,7 @@ To provide a more user-friendly way of loading HomePortals pages, you can take a
 	</cffunction>
 	
 
-[[br]]
+
 
 ### TIP: Show Debug information at the end of every request
 
@@ -135,8 +135,8 @@ HomePortals comes with a handy cfm file that you can use to display some debuggi
 
 
 
-[[br]]
-[[br]]
+
+
 
 # Integrated
 

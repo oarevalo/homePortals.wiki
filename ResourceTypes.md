@@ -1,7 +1,7 @@
 
 All [wiki:Resources resources] in a HomePortals application are classified according to their type. Resource types are used to describe the different properties or characteristics that a resource can have.
 
-[[br]]
+
 
 # Defining Resources Types
 

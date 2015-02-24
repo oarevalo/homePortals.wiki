@@ -7,7 +7,7 @@ The main component for a page object is `homePortals.components.pageBean`
 
 The pageBean object also contains the logic to parse to and from a page's XML representation.
 
-[[br]]
+
 
 # Page Structure
 
@@ -15,7 +15,7 @@ A page in HomePortals is a hierarchical structure of multiple elements. Elements
 
 See HomePortalsPageElements for more about each page element.
 
-[[br]]
+
 
 # Parent Pages and Page Inheritance
 
@@ -27,7 +27,7 @@ A parent page is declared by using page properties. To set a parent page use the
 
 *NOTE:* Properties inherited from a parent are only resolved by the pageRenderer, so they are not available if loading the page directly using the pageBean cfc.
 
-[[br]]
+
 
 
 # The Page Renderer
@@ -36,7 +36,7 @@ A pageBean by itself is only a container of the page structure and it does not k
 
 You obtain a reference to a pageRenderer object anytime you make a call to `homePortals.load()`,`homePortals.loadPage()` or `homePortals.loadPageBean()`.
 
-[[br]]
+
 
 # Storing Pages on a Database
 

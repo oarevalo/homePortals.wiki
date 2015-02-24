@@ -29,7 +29,7 @@ You can use the setter/getters on this object to modify the configuration of the
 
 initEnv() takes a boolean parameter that is used to indicate whether to initialize the plugins or not. By default is TRUE. This flag is useful for whenever its a plugin who is making the call to initEnv() so it avoids going on an endless loop.
 
-[[br]]
+
 
 # XML-based Configuration
 
@@ -39,7 +39,7 @@ This is the standard way for configuring HomePortals. All server-wide settings a
 * The contentRoot will be set to the application directory
 * If there are no resourceLibrary paths defined, then resourceLibrayPath will be set to the application's directory.
 
-[[br]]
+
 
 # CFC-based Configuration
 

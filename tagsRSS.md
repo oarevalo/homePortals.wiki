@@ -2,7 +2,7 @@
 # Overview
 This content renderer displays the contents of an RSS feed.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -13,7 +13,7 @@ This content renderer displays the contents of an RSS feed.
 ||readMoreURL||string||If not empty displays a Read More link pointing to this URL||
 ||showRSSTitle||boolean||Controls whether to display the feed title above the feed items. Defaults to True.||
 
-[[br]]
+
 
 # Usage Notes
 RSS Feeds are cached using the same cache settings defined for the Catalog.

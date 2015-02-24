@@ -2,7 +2,7 @@ MVC ([Model-View-Controller](http://en.wikipedia.org/wiki/Model%E2%80%93View%E2%
 
 For that reason, when you need to develop an application with a significant amount of business logic, but still want the convenience and layout management features of HomePortals, it is a very good practice to use HomePortals as a complement to a proper MVC framework or architecture.
 
-[[br]]
+
 
 # General Guidelines
 
@@ -24,7 +24,7 @@ The actual page rendering, or view, requires only to call the loadPage() method 
 	
 	<cfoutput>#html#</cfoutput>
 	
-[[br]]
+
 
 # Resources and Sample Applications
 

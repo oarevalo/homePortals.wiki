@@ -10,7 +10,7 @@ Templates are always referenced by their name and type. A HomePortals applicatio
 
 Templates do not need to be declared explicitly by every page and module; whenever a template is not defined, HomePortals will use the default templates for each type. 
 
-[[br]]
+
 
 # Configuring Templates
 
@@ -27,14 +27,14 @@ On [wiki:homePortals-config.xml homePortals-config.xml.cfm] you declare template
 	</renderTemplates>
 	
 
-*name:* This is the name by which the template will be referenced elsewhere.[[br]]
-*type:* Either 'module' or 'page'[[br]]
-*href:* Path to the location where the template document is located. This path can be either relative to the application directory or if it starts with a '/' then it is relative to the web server's root.[[br]]
-*default:* Indicates whether to use this template as the default for this type of module[[br]]
+*name:* This is the name by which the template will be referenced elsewhere.
+*type:* Either 'module' or 'page'
+*href:* Path to the location where the template document is located. This path can be either relative to the application directory or if it starts with a '/' then it is relative to the web server's root.
+*default:* Indicates whether to use this template as the default for this type of module
 
 HomePortals comes with three pre-defined templates located in the `/homePortals/templates/` directory. However, you can create more templates to suit your needs. Also, you can override templates by declaring your own templates but using the same name. Templates defined at the application level will take precedence over templates defined at the global level.
 
-[[br]]
+
 
 # Defining Which Template To Use
 
@@ -59,7 +59,7 @@ In the case of modules, you use the moduleTemplate attribute. This attribute mus
 
 If you don't explicitly indicate which template to use (either page or module), HomePortals will use whichever is defined to be the "default" template for its kind.
 
-[[br]]
+
 
 # Template Tokens
 
@@ -79,7 +79,7 @@ The following table illustrates the available template tokens:
 ||$MODULE_XYZ$||Module||This token is replaced by the contents of a property of name *XYZ*, where XYZ can be any of the standard module properties, such as title, class or style, or can be a custom/user-defined property. If no matching property is found an empty string is sent to the output||
 ||$MODULE_CONTENT$||Module||Rendered output of the module||
 
-[[br]]
+
 
 # Page Templates and Implicit Layouts
 
@@ -129,7 +129,7 @@ Your pages can benefit from implicit layouts like this:
 
 When using customized page templates, you can use implicit layout to greatly simplify your pages. Also, note that you cannot mix implicit and explicit layouts on the same page. If you use the <layout /> block on a page, then all page locations used on modules need to map to any of the declared layout regions on the <layout/> block. Unmapped locations are not displayed.
 
-[[br]]
+
 
 # The Template Manager
 

@@ -2,7 +2,7 @@
 # Overview
 Inserts a block of HTML-formatted content into the page. Content can be located on the same server or retrieved from an external URL. Content can also be obtained from the resource library.
 
-[[br]]
+
 
 # Properties
 ||*Name_'||'''Type'''||'_Description*||
@@ -13,7 +13,7 @@ Inserts a block of HTML-formatted content into the page. Content can be located 
 ||cacheTTL||numeric||The time to live for cached entries (only applies for external content)||
 
 
-[[br]]
+
 
 # Usage Notes
 _none_

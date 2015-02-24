@@ -3,7 +3,7 @@ HomePortals is a web development framework focused on handling both the content 
 
 Using HomePortals, a developer needs to only specify which elements will be displayed on a page and in which layout regions. The engine will handle the instantiation, execution and rendering of these elements and will display everything as a fully rendered HTML page.
 
-[[br]]
+
 
 # Features
 
@@ -21,7 +21,7 @@ Here are some features that are part of the HomePortals engine or environment:
 * Multiple page and module layouts [wiki:HomePortalsTemplates templates].
 * Custom [wiki:ContentRenderers content renderers].
 
-[[br]]
+
 # Extending HomePortals
 The HomePortals platform is designed so that it can be easily extended. There are multiple hook points and features that allow you to customize pretty much every aspect of the HomePortals environment.
 

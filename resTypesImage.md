@@ -2,7 +2,7 @@
 # Overview
 This resource type is used to represent an image document.
 
-[[br]]
+
 # Resource Definition
 This is how the resource is declared on the global [wiki:homePortals-config.xml homePortals-config.xml.cfm]
 
