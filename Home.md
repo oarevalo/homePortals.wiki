@@ -51,7 +51,7 @@ Download latest version at: [http://www.homeportals.net/downloads.cfm]
 * [[HowTo: Writing your Own Templates|howtoTemplates]]
 
 # Built-In Plugins, Renderers, Resources, etc
-* Plugins: [[Accounts|HomePortalsAccounts]], [[Modules|HomePortalsModules]], [CMS|pluginsCMS]], [[Skins|pluginsSkins]], [[jquery|pluginsJquery]]
+* Plugins: [[Accounts|HomePortalsAccounts]], [[Modules|HomePortalsModules]], [[CMS|pluginsCMS]], [[Skins|pluginsSkins]], [[jquery|pluginsJquery]]
 * Content Renderers: [[content|tagsContent]], [[contentList|tagsContentList]], [[custom|tagsCustom]], [[image|tagsImage]], [[navMenu|tagsNavMenu]], [[rss|tagsRSS]], [[text|tagsText]], [[view|tagsView]], [[form|tagsForm]], [[imageList|tagsImageList]], [[resourceList|tagsResourceList]], [[resourceView|tagsResourceView]]
 * Resource Types: [[content|resTypesContent]], [[feed|resTypesFeed]], [[image|resTypesImage]]
 
