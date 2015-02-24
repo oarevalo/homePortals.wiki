@@ -14,7 +14,7 @@ Here are some features that are part of the HomePortals engine or environment:
 * Provides a great foundation for building custom [[authoring|pluginsCMS]] and [CMS](http://www.coldbricks.com) tools.
 * Configurable either by using an XML settings document or programmatically by building a [[configuration bean object|ConfigurationAndSettings]].
 * Entire environment is contained within a [[singleton instance|HomePortalsEngine]], so that it can be used within a larger application and with DI (Dependency Injection) frameworks.
-* [[wiki:HomePortalsPages Page definitions]] can be read from XML documents or assembled dynamically using objects.
+* [[Page definitions|HomePortalsPages]] can be read from XML documents or assembled dynamically using objects.
 * Page documents can be stored either on the [[file system|PageProvider]](default) or on a [[database|HomePortalsPages#StoringPagesonaDatabase]].
 * Keeps your site content organized using [[resource libraries|ResourceLibraries]].
 * Extensible via [[plugins|HomePortalsPlugins]].
