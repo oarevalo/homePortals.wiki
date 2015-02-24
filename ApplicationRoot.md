@@ -1,0 +1,1 @@
+The Application Root is the root directory where a HomePortals application is located. Typicall HomePortals applications contain a directory named config where the [wiki:homePortals-config.xml] file is located. However this is not mandatory.

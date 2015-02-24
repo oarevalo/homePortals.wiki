@@ -1,0 +1,1 @@
+The Accounts Root is a directory where HomePortals stores all files for the accounts. A HomePortalsAccount is a set of related pages that share the same owner.

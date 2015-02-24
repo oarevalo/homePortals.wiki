@@ -1,0 +1,1 @@
+The directory where the ResourceLibrary for a HomePortals application is located.
