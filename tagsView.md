@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Use this content renderer to include an existing CFML view or template on a page.
 

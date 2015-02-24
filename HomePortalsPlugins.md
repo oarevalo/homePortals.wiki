@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Plugins are a mechanism provided by the HomePortals platform to allow custom behaviors and extensions. The basic idea is that the platform provides specific hooks or extensions points in which it can call arbitrary code that you provide. Plugins can do a lot of things during runtime, such as modifying the app configuration, modify the page after it has been rendered, apply custom logic when a page is called, etc. A common use for plugins is also to encapsulate or bundle together a specific configuration and apply it to an existing app, such as adding a new resource type, resource library and content renderer that work together.
 

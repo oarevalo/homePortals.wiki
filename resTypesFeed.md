@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Feeds are either RSS or Atom feeds from external sources that you can use with feed-enabled modules to display their contents on your site.
 

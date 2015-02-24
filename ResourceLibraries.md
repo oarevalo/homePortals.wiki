@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 In HomePortals, [wiki:Resources resources] are collections of objects that can be reused by many pages. Typical resources are content fragments, skins, RSS feeds, and images. Resources are always grouped in Resource Libraries. A Resource Library, then, is a collection of different types of resources.
 
 A HomePortals application can use resources from any number of resource libraries, as long as they are declared on the application configuration.

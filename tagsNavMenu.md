@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This content renderer displays a simple navigation menu.
 

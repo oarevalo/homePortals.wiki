@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 The engine is the heart of any HomePortals-powered application. It is a singleton that provides the runtime environment for any application that uses the HomePortals platform. The engine is implemented by the `homePortals.components.homePortals` component.
 
 The engine is responsible for loading the app's config settings, rendering the HTML content that should be sent to the browser and for providing access to the platform's main components.

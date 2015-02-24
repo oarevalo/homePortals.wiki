@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Displays a list of available image resources.
 

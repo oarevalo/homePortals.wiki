@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This resource type is used to represent an image document.
 

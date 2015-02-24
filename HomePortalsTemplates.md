@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 When composing a page HomePortals uses templates as a blueprint for the overall HTML structure of the final document.
 
 HomePortals uses two types of templates: Page Templates and Module Templates.

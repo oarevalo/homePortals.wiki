@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 
 This plugin provides a framework for user management and personalization features to a HomePortals application.

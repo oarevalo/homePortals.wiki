@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 A content renderer is a component in HomePortals that is responsible for processing and redering each module declared on a HomePortalsPage.
 
 Content renderers are implemented as ColdFusion Components (CFCs) and must be registered in HomePortals configuration.

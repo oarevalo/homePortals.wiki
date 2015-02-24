@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 HomePortals can be used in several ways, depending mainly on the overall environment in which the application is built.
 
 There are basically two ways in which you can use HomePortals in your applications: [wiki:UsingHomePortals#Standalone standalone] and [wiki:UsingHomePortals#Integrated integrated]. 

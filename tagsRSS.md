@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This content renderer displays the contents of an RSS feed.
 

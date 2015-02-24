@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Use this content renderer to display an image.
 

@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 The *Modules* plugin provides a framework to create interactive widgets or modules that can be used on HomePortals pages. This modules are full mini MVC applications, with controller, layouts and multiple views.
 

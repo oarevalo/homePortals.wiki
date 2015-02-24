@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 Resources are collections of objects that can be reused by many pages. Typical resources are content fragments, skins, RSS feeds, and images. 
 
 Resources are always grouped in [wiki:ResourceLibraries Resource Libraries].

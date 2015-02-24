@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 The purpose of this wiki is to manage and track the development of the HomePortals Framework project. This site also acts as a central point where to store all documentation and related information to the project.
 
 [[br]]

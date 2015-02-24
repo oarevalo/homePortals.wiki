@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Although HomePortals provides default templates for page and modules, you are not restricted to use the provided templates for all your pages. You can create your own custom templates that better fit your needs. This section will describe the basic steps required to create and use your own templates. We will assume that you want to create both a new Page template and a Module template.
 

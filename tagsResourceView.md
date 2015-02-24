@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Displays information about a specific resource.
 

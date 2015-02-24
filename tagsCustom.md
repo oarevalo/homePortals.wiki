@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This renderer is used to facilitate the construction of contentRenderers based on pure HTML text and that don't require additional server-side processing. This renderer is ideal for wrapping common public javascript/html widgets found on the Internet. This cfc is itended to act as a base class and to be extended by the actual renderers that want to use it.
 

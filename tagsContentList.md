@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Displays a list of available Content resources with a customizable URL.
 

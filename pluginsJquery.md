@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This plugin loads the jquery and jquery-ui Javascript frameworks. 
 

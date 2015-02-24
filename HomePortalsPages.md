@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 Pages are the central component of a HomePortals applications. These are constructs that describe the layout, organization and content of a particular web page.
 
 Pages in HomePortals can be expressed either as XML documents or in a more abstract way, as a collection of linked objects. Typically pages are saved as XML files for persistence, however a program can also assemble page objects programmatically.

@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Content resources are blocks of HTML-formatted text that can be reused across a site.
 

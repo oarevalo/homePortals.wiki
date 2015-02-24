@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 The HomePortals environment can be configured either by providing a configuration XML file, or by programmatically creating a configuration bean object.
 
 When initializing the homePortals component (homePortals.components.homePortals), it will do these steps in order:

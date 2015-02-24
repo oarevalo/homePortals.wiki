@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 Use this content renderer to creates a simple form on the page.
 

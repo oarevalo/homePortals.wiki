@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This plugin provides a way of 'skinning' site pages. Skins are created as regular Resources and stored on the resource library. Skins are used on a per-page basis, but can be defined for the entire application by using a page property.
 

@@ -76,6 +76,6 @@ Now, to create our page, use any text editor to create the following file and na
 
 Now, we can use a browser to go to `http://path.to.server/helloworld` and we will see both of our content elements side by side.
 
-[[Image(hp_hello_world.png)]]
+[[hp_hello_world.png]]
 
 This is barely scratching the surface of what you can do with HomePortals. HomePortals provides many more features that you can use. 

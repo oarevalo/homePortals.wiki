@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 The main use of HomePortals is to display HTML content. This content is contained in [wiki:HomePortalsPages HomePortals Pages]. A page provides information about the overall layout, content, stylesheet, etc that needs to be displayed.
 
 To display a page, an application must request the HomePortals engine to load and process the requested page. This can be done either by passing the path to the desired page or by assembling the page programmatically using a pageBean object (`homePortals.components.pageBean`). To ask HomePortals to load the page your application needs to call either the `homePortals.loadPage()` method or the `homePortals.loadPageBean()` method depending on whether the argument is the page path or a pageBean.

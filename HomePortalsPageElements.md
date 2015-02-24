@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 Pages in HomePortals can be defined either as XML documents or programatically as an instance of `homePortals.components.pageBean`
 
 When building a page as an XML document, the root element must be <Page/>

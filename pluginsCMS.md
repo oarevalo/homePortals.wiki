@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 # Overview
 This plugin provides an in-page authoring interface for managing site content and layout. The CMS user interface is invoked by appending the 'admin' parameter to the current URL
 

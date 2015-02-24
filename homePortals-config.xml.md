@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 #!html
 	<div style="border:1px solid silver;background-color:#ebebeb;padding:10px;">
 	<b>NOTICE:</b> Since version 3.1.475 the main config file is now homePortals-config.xml.cfm
